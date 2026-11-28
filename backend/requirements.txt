@@ -1,7 +1,7 @@
 fastapi==0.115.12
 uvicorn[standard]==0.34.2
 sqlalchemy==2.0.40
-psycopg[binary]==3.2.6
+psycopg2-binary==2.9.10
 pydantic-settings==2.8.1
 faster-whisper==1.1.1
 python-multipart==0.0.20
